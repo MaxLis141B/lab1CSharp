@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="task2.cs" />
+  </Folder>
+  <Project Path="../Test1/Test1.csproj" Id="25c23d32-4dbe-47cf-a1e3-fc6d2f508914" />
+  <Project Path="lab1.csproj" />
+</Solution>
